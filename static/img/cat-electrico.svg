@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-labelledby="t"><title id="t">Ilustración de un coche eléctrico</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A6A1F"/><stop offset="0.5" stop-color="#F6E2A6"/><stop offset="1" stop-color="#B8913A"/></linearGradient>
+<radialGradient id="l" cx="0.5" cy="0.85" r="0.6"><stop offset="0" stop-color="#D4AF5A" stop-opacity="0.35"/><stop offset="1" stop-color="#D4AF5A" stop-opacity="0"/></radialGradient>
+<filter id="b"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<rect width="600" height="340" fill="#08130D"/>
+<g stroke="#D4AF5A" stroke-opacity="0.1"><path d="M0 280 H600 M0 310 H600"/><path d="M300 250 L-100 340 M300 250 L100 340 M300 250 L500 340 M300 250 L700 340"/></g>
+<ellipse cx="300" cy="282" rx="250" ry="26" fill="url(#l)"/>
+<ellipse cx="300" cy="282" rx="220" ry="7" fill="#000" opacity="0.7"/>
+<g fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M74 248 C74 226 86 216 112 210 L196 196 C238 160 282 142 340 140 L398 140 C452 144 492 168 524 198 L546 206 C558 210 564 222 564 238 L564 252 C564 258 560 262 554 262 L84 262 C78 262 74 258 74 252 Z"/><path d="M222 194 C258 166 298 154 340 152 L396 152 C434 156 466 172 492 194 Z"/><circle cx="166" cy="260" r="34"/><circle cx="470" cy="260" r="34"/><path d="M290 70 L262 112 H300 L280 150" stroke-width="5"/><path d="M110 228 C260 220 410 220 552 226" stroke-width="2"/><path d="M530 210 L560 216" stroke-width="6"/></g>
+<g stroke="#F6E2A6" stroke-opacity="0.5" stroke-width="1.5" fill="none"><path d="M40 40 h22 M40 40 v22 M560 40 h-22 M560 40 v22"/></g>
+</svg>

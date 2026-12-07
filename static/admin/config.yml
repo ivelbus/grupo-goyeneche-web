@@ -1,0 +1,84 @@
+# Panel de Grupo Goyeneche Gallery — https://grupogoyenechegallery.com/admin/
+# Acceso: usuarios invitados en Netlify > Identity. Cada cambio publica la web en 1-2 minutos.
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    create: "Panel: alta de {{collection}} «{{slug}}»"
+    update: "Panel: cambio en {{collection}} «{{slug}}»"
+    delete: "Panel: baja de {{collection}} «{{slug}}»"
+    uploadMedia: "Panel: foto {{path}}"
+    deleteMedia: "Panel: borrada foto {{path}}"
+
+locale: es
+site_url: https://grupogoyenechegallery.com
+display_url: https://grupogoyenechegallery.com
+logo_url: /img/logo.jpg
+media_folder: static/img/coches
+public_folder: /img/coches
+
+collections:
+  - name: coches
+    label: Coches
+    label_singular: Coche
+    description: "Coches en venta. Los marcados como «Vendido» desaparecen de la web automáticamente. Sube las fotos en horizontal; la primera es la portada."
+    folder: data/coches
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{marca}}-{{modelo}}-{{version}}-{{anio}}"
+    identifier_field: modelo
+    summary: "{{marca}} {{modelo}} · {{anio}} · {{precio}} € · {{estado}}"
+    sortable_fields: [fecha, precio, marca, anio, km]
+    view_filters:
+      - {label: Disponibles, field: estado, pattern: disponible}
+      - {label: Reservados, field: estado, pattern: reservado}
+      - {label: Vendidos, field: estado, pattern: vendido}
+    fields:
+      - {label: Estado, name: estado, widget: select, default: disponible, options: [{label: Disponible, value: disponible}, {label: Reservado, value: reservado}, {label: "Vendido (se oculta de la web)", value: vendido}]}
+      - {label: "Destacado (sale primero en la portada)", name: destacado, widget: boolean, default: false, required: false}
+      - {label: Marca, name: marca, widget: string, hint: "Ej.: BMW"}
+      - {label: Modelo, name: modelo, widget: string, hint: "Ej.: Serie 3"}
+      - {label: Versión, name: version, widget: string, required: false, hint: "Ej.: 320d M Sport 190 CV"}
+      - {label: Año, name: anio, widget: number, value_type: int, min: 1950, max: 2030}
+      - {label: Kilómetros, name: km, widget: number, value_type: int, min: 0}
+      - {label: "Precio (€)", name: precio, widget: number, value_type: int, min: 0}
+      - {label: "Precio anterior (€), si lo has rebajado", name: precio_anterior, widget: number, value_type: int, required: false}
+      - {label: Combustible, name: combustible, widget: select, options: [{label: Diésel, value: diesel}, {label: Gasolina, value: gasolina}, {label: Híbrido, value: hibrido}, {label: Híbrido enchufable, value: hibrido-enchufable}, {label: Eléctrico, value: electrico}, {label: GLP, value: glp}]}
+      - {label: Cambio, name: cambio, widget: select, required: false, options: [{label: Manual, value: manual}, {label: Automático, value: automatico}]}
+      - {label: "Potencia (CV)", name: potencia_cv, widget: number, value_type: int, required: false}
+      - {label: Carrocería, name: carroceria, widget: select, required: false, options: [{label: Berlina, value: berlina}, {label: Compacto, value: compacto}, {label: SUV / 4x4, value: suv}, {label: Coupé, value: coupe}, {label: Cabrio, value: cabrio}, {label: Familiar, value: familiar}, {label: Monovolumen, value: monovolumen}, {label: Furgoneta, value: furgoneta}]}
+      - {label: Etiqueta DGT, name: etiqueta_dgt, widget: select, required: false, options: ["0", "ECO", "C", "B", "Sin etiqueta"]}
+      - {label: Color, name: color, widget: string, required: false}
+      - {label: Garantía, name: garantia, widget: string, required: false, hint: "Ej.: 12 meses por escrito"}
+      - label: Fotos
+        name: fotos
+        widget: list
+        required: false
+        hint: "Arrastra para ordenar. La primera es la portada. Mejor en horizontal y de menos de 1 MB cada una."
+        fields:
+          - {label: Foto, name: foto, widget: image, choose_url: true}
+      - {label: Descripción, name: descripcion, widget: markdown, required: false, buttons: [bold, italic, bulleted-list, numbered-list, heading-three], editor_components: [], hint: "Equipamiento, mantenimiento, estado, por qué merece la pena…"}
+      - {label: "Descripción en inglés (opcional)", name: descripcion_en, widget: markdown, required: false, buttons: [bold, italic, bulleted-list], editor_components: []}
+      - {label: "Enlace al anuncio en coches.net (opcional)", name: enlace_cochesnet, widget: string, required: false}
+      - {label: Fecha de alta, name: fecha, widget: datetime, format: "YYYY-MM-DDTHH:mm:ss", date_format: "DD/MM/YYYY", time_format: "HH:mm"}
+
+  - name: ajustes
+    label: Reseñas
+    files:
+      - name: resenas
+        label: Reseñas de clientes
+        file: data/reviews.json
+        format: json
+        description: "Solo reseñas reales, copiadas de Google o Wallapop. Inventar reseñas es publicidad engañosa."
+        fields:
+          - label: Reseñas
+            name: resenas
+            widget: list
+            summary: "{{fields.name}} · {{fields.source}}"
+            fields:
+              - {label: Origen, name: source, widget: select, options: [{label: Google, value: google}, {label: Wallapop, value: wallapop}]}
+              - {label: "Nombre (nombre e inicial)", name: name, widget: string}
+              - {label: "Coche comprado (opcional)", name: car, widget: string, required: false}
+              - {label: Texto, name: text, widget: text}
