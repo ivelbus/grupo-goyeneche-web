@@ -1,0 +1,26 @@
+{
+  "estado": "disponible",
+  "destacado": true,
+  "marca": "Porsche",
+  "modelo": "Cayenne",
+  "version": "3.0 TD Tiptronic",
+  "anio": 2012,
+  "km": 237000,
+  "combustible": "diesel",
+  "cambio": "automatico",
+  "potencia_cv": 245,
+  "precio": 21000,
+  "carroceria": "suv",
+  "etiqueta_dgt": "",
+  "color": "",
+  "garantia": "",
+  "fotos": [
+    {
+      "foto": "https://pro.fastly.ccdn.es/pro/pro/vehicles/images/ce/ceb00ba7-49cc-49ba-95ef-357b06dc1979/640x480cut/"
+    }
+  ],
+  "descripcion": "",
+  "descripcion_en": "",
+  "enlace_cochesnet": "https://www.coches.net/porsche-cayenne-30-td-tiptronic-5p-diesel-2013-en-madrid-72095452-covo.aspx",
+  "fecha": "2026-12-07T10:50:00"
+}

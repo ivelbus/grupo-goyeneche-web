@@ -1,0 +1,26 @@
+{
+  "estado": "disponible",
+  "destacado": false,
+  "marca": "Land Rover",
+  "modelo": "Range Rover Evoque",
+  "version": "2.0 eD4 150 CV SE",
+  "anio": 2016,
+  "km": 160000,
+  "combustible": "diesel",
+  "cambio": "",
+  "potencia_cv": 150,
+  "precio": 12300,
+  "carroceria": "suv",
+  "etiqueta_dgt": "",
+  "color": "",
+  "garantia": "",
+  "fotos": [
+    {
+      "foto": "https://pro.fastly.ccdn.es/pro/pro/vehicles/images/9d/9d791ad3-3ad4-4682-a7b7-3d7b8c00f856/640x480cut/"
+    }
+  ],
+  "descripcion": "",
+  "descripcion_en": "",
+  "enlace_cochesnet": "https://www.coches.net/land-rover-range-rover-evoque-20l-ed4-diesel-110kw-150cv-4x2-se-5p-diesel-2017-en-madrid-72095297-covo.aspx",
+  "fecha": "2026-12-07T10:45:00"
+}

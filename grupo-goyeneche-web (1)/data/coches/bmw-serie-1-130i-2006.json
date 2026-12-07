@@ -1,0 +1,26 @@
+{
+  "estado": "disponible",
+  "destacado": false,
+  "marca": "BMW",
+  "modelo": "Serie 1",
+  "version": "130i",
+  "anio": 2006,
+  "km": 269000,
+  "combustible": "gasolina",
+  "cambio": "",
+  "potencia_cv": 265,
+  "precio": 9990,
+  "carroceria": "compacto",
+  "etiqueta_dgt": "",
+  "color": "",
+  "garantia": "",
+  "fotos": [
+    {
+      "foto": "https://pro.fastly.ccdn.es/pro/pro/vehicles/images/7d/7d17d9ac-e714-4e19-8dc6-1a629f5d6ce1/640x480cut/"
+    }
+  ],
+  "descripcion": "",
+  "descripcion_en": "",
+  "enlace_cochesnet": "https://www.coches.net/bmw-serie-1-130i-5p-gasolina-2006-en-madrid-71623884-covo.aspx",
+  "fecha": "2026-12-07T10:44:00"
+}

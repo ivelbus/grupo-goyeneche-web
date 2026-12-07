@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t">
+<title id="t">Ilustración de un coche durante una inspección con los puntos revisados marcados</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12291D"/><stop offset="1" stop-color="#0B3219"/></linearGradient>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6F1E6"/><stop offset="1" stop-color="#D9CFB6"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9CF8A"/><stop offset="1" stop-color="#B8913A"/></linearGradient>
+<radialGradient id="spot" cx="0.5" cy="0.35" r="0.6"><stop offset="0" stop-color="#2D5A3D" stop-opacity="0.9"/><stop offset="1" stop-color="#0B3219" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="520" fill="url(#bg)"/>
+<ellipse cx="400" cy="200" rx="380" ry="230" fill="url(#spot)"/>
+<!-- suelo y rampa -->
+<rect x="60" y="398" width="680" height="10" rx="5" fill="#D4AF5A" opacity="0.35"/>
+<ellipse cx="400" cy="398" rx="290" ry="16" fill="#000" opacity="0.35"/>
+<!-- carrocería -->
+<path d="M150 360 C150 330 165 316 200 308 L268 296 C300 258 340 232 400 228 L500 228 C548 230 580 252 612 292 L660 302 C690 308 704 326 704 352 L704 368 C704 376 698 382 690 382 L162 382 C155 382 150 376 150 368 Z" fill="url(#body)" stroke="#B8A57A" stroke-width="2"/>
+<!-- ventanas -->
+<path d="M292 296 C318 266 350 248 398 246 L452 246 L452 296 Z" fill="#1E3D2B"/>
+<path d="M468 246 L500 246 C536 248 560 266 586 296 L468 296 Z" fill="#1E3D2B"/>
+<path d="M300 288 C320 268 345 256 380 252" stroke="#F6F1E6" stroke-width="3" opacity="0.25" fill="none"/>
+<!-- detalles -->
+<line x1="458" y1="300" x2="458" y2="376" stroke="#B8A57A" stroke-width="2"/>
+<rect x="420" y="318" width="22" height="5" rx="2.5" fill="#8A7A55"/>
+<rect x="530" y="318" width="22" height="5" rx="2.5" fill="#8A7A55"/>
+<path d="M676 318 L700 322 L700 336 L676 334 Z" fill="#E9CF8A"/>
+<path d="M156 330 L176 326 L176 342 L154 344 Z" fill="#C24A3A" opacity="0.85"/>
+<rect x="150" y="360" width="554" height="6" fill="#B8A57A" opacity="0.5"/>
+<!-- ruedas -->
+<g><circle cx="250" cy="382" r="44" fill="#141A16"/><circle cx="250" cy="382" r="26" fill="#3A433D"/><circle cx="250" cy="382" r="9" fill="url(#gold)"/></g>
+<g><circle cx="600" cy="382" r="44" fill="#141A16"/><circle cx="600" cy="382" r="26" fill="#3A433D"/><circle cx="600" cy="382" r="9" fill="url(#gold)"/></g>
+<!-- puntos de inspección -->
+<g fill="none" stroke="#D4AF5A" stroke-width="1.5" stroke-dasharray="4 5" opacity="0.8">
+<path d="M688 326 L730 250"/><path d="M420 236 L420 150"/><path d="M250 340 L170 250"/><path d="M600 340 L640 470"/><path d="M200 310 L110 380"/>
+</g>
+<g>
+<circle cx="730" cy="236" r="22" fill="url(#gold)"/><path d="M720 236 l7 7 l13 -14" stroke="#0B3219" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="420" cy="132" r="22" fill="url(#gold)"/><path d="M410 132 l7 7 l13 -14" stroke="#0B3219" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="160" cy="236" r="22" fill="url(#gold)"/><path d="M150 236 l7 7 l13 -14" stroke="#0B3219" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="646" cy="478" r="22" fill="#E7B23C"/><path d="M646 466 v14 M646 486 v1" stroke="#0B3219" stroke-width="4" stroke-linecap="round"/>
+<circle cx="100" cy="392" r="22" fill="url(#gold)"/><path d="M90 392 l7 7 l13 -14" stroke="#0B3219" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<!-- lupa -->
+<g transform="translate(520 70)">
+<circle cx="0" cy="0" r="38" fill="none" stroke="#D4AF5A" stroke-width="7"/>
+<circle cx="0" cy="0" r="30" fill="#F6F1E6" opacity="0.08"/>
+<line x1="27" y1="27" x2="62" y2="62" stroke="#D4AF5A" stroke-width="11" stroke-linecap="round"/>
+</g>
+</svg>
