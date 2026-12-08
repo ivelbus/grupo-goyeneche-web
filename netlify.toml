@@ -1,5 +1,5 @@
 [build]
-  command = "python3 tools/reglas_texto.py && python3 build.py && python3 tools/seo_final.py"
+  command = "python3 tools/textos_legales.py && python3 tools/reglas_texto.py && python3 build.py && python3 tools/seo_final.py"
   publish = "dist"
 
 [build.environment]
