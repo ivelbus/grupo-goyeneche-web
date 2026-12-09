@@ -215,10 +215,10 @@ for lang, items in (("es", ES), ("en", EN)):
     for it in items:
         d = dict(it)
         if lang == "es":
-            d.update(home="/", cta="Escribir por WhatsApp", line="WhatsApp y teléfono: 640 26 12 70 · C. Atenas, 24, 28813 Torres de la Alameda (Madrid)",
+            d.update(home="/", cta="Escribir por WhatsApp", line="WhatsApp y teléfono: 651 92 16 58 · C. Atenas, 24, 28813 Torres de la Alameda (Madrid)",
                      cta_title="Hablemos por WhatsApp", cta_text="Pulsa el botón y se abrirá WhatsApp con tu mensaje preparado. Te respondemos directamente.")
         else:
-            d.update(home="/en/", cta="Message us on WhatsApp", line="WhatsApp and phone: +34 640 26 12 70 · C. Atenas, 24, 28813 Torres de la Alameda (Madrid)",
+            d.update(home="/en/", cta="Message us on WhatsApp", line="WhatsApp and phone: +34 651 92 16 58 · C. Atenas, 24, 28813 Torres de la Alameda (Madrid)",
                      cta_title="Let's talk on WhatsApp", cta_text="Tap the button and WhatsApp opens with your message ready. We reply directly.")
         with open(os.path.join(ROOT, "pages", lang, "svc-" + it["file"]), "w", encoding="utf-8") as f:
             f.write(TPL.format(**d))

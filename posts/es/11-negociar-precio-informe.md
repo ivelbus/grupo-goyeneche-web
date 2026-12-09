@@ -59,4 +59,4 @@ Comparar dos coches solo por el importe es incompleto. Según la Comunidad de Ma
 
 ## Negociar bien es negociar informado
 
-Un buen precio no es el más bajo, sino el que se corresponde con el estado real del coche. Si quieres que alguien revise el informe y el coche contigo antes de hablar de cifras, en el [asesoramiento de compra de Grupo Goyeneche](/asesoramiento-compra-coche/) te ayudamos a preparar esa conversación. Puedes escribirnos por WhatsApp al 640 26 12 70.
+Un buen precio no es el más bajo, sino el que se corresponde con el estado real del coche. Si quieres que alguien revise el informe y el coche contigo antes de hablar de cifras, en el [asesoramiento de compra de Grupo Goyeneche](/asesoramiento-compra-coche/) te ayudamos a preparar esa conversación. Puedes escribirnos por WhatsApp al 651 92 16 58.

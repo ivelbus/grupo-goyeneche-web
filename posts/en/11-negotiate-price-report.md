@@ -59,4 +59,4 @@ Comparing two cars on price alone is incomplete. According to the Community of M
 
 ## Negotiating well means negotiating informed
 
-A good price is not the lowest one but the one that matches the car's real condition. If you would like someone to go through the report and the car with you before talking figures, [Grupo Goyeneche's car buying advice](/en/car-buying-advice/) can help you prepare for that conversation. You can message us on WhatsApp on 640 26 12 70.
+A good price is not the lowest one but the one that matches the car's real condition. If you would like someone to go through the report and the car with you before talking figures, [Grupo Goyeneche's car buying advice](/en/car-buying-advice/) can help you prepare for that conversation. You can message us on WhatsApp on 651 92 16 58.
