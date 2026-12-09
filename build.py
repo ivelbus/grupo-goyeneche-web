@@ -31,7 +31,7 @@ BASE = SITE["url"].rstrip("/")
 T = {
     "es": {
         "nav_cars": "Coches en venta", "nav_buy": "Comprar", "nav_sell": "Vender", "nav_value": "Tasar", "nav_find": "Te lo buscamos",
-        "nav_blog": "Blog", "nav_contact": "WhatsApp <span class=\"hide-sm\">640 26 12 70</span>", "switch": "English",
+        "nav_blog": "Blog", "nav_contact": "WhatsApp <span class=\"hide-sm\">651 92 16 58</span>", "switch": "English",
         "legal": "Aviso legal", "privacy": "Privacidad", "cookies": "Cookies", "terms": "Condiciones de uso",
         "cookie_settings": "Configurar cookies", "brand_line": "Una marca de",
         "blog_title": "Blog Grupo Goyeneche: la verdad del coche usado",
@@ -46,7 +46,7 @@ T = {
     },
     "en": {
         "nav_cars": "Cars for sale", "nav_buy": "Buy", "nav_sell": "Sell", "nav_value": "Valuation", "nav_find": "Car sourcing",
-        "nav_blog": "Blog", "nav_contact": "WhatsApp <span class=\"hide-sm\">+34 640 26 12 70</span>", "switch": "Español",
+        "nav_blog": "Blog", "nav_contact": "WhatsApp <span class=\"hide-sm\">+34 651 92 16 58</span>", "switch": "Español",
         "legal": "Legal notice", "privacy": "Privacy", "cookies": "Cookies", "terms": "Terms of use",
         "cookie_settings": "Cookie settings", "brand_line": "A brand of",
         "blog_title": "Grupo Goyeneche Blog: the truth about used cars",
