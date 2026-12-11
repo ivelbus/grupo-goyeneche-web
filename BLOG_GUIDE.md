@@ -47,7 +47,7 @@ Lunes, miércoles, viernes y domingo. Alternar categorías; no repetir un tema y
 Marcar con [x] al publicar.
 
 - [x] Cómo negociar el precio de un coche usado con un informe en la mano
-- [ ] Qué es la ITV y qué mirar en el historial de inspecciones
+- [x] Qué es la ITV y qué mirar en el historial de inspecciones
 - [ ] Etiquetas ambientales de la DGT y zonas de bajas emisiones en Madrid
 - [ ] Contrato de compraventa de un coche usado: qué debe incluir
 - [ ] Cambio de titularidad: pasos, impuestos y plazos
