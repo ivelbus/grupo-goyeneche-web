@@ -19,6 +19,7 @@ category: (una de las categorías de abajo)
 ```
 
 - Cuerpo en Markdown: párrafos, `##` y `###`, listas con `-` o `1.`, **negrita** y enlaces `[texto](url)`. Sin tablas ni imágenes.
+- Excepción: el equipo puede pedir una imagen propia (con el logo, nunca copiada de otra web). Se genera con `tools/guia_fotos.py` y se inserta en una línea aparte con `![texto alternativo](/img/guias/archivo.svg)`. Las entradas automáticas no llevan imágenes.
 - Extensión: 600-900 palabras en español; la versión en inglés es una traducción fiel y natural (inglés británico), no un texto distinto.
 - Al menos 2 enlaces internos a entradas existentes (rutas `/blog/slug/` en español y `/en/blog/slug/` en inglés).
 - Termina con un párrafo breve que conecte con un servicio de Grupo Goyeneche, sin presión comercial.
@@ -76,3 +77,4 @@ Marcar con [x] al publicar.
 - [ ] Climatización: mantenimiento y averías comunes
 - [ ] Derecho de desistimiento en compras a distancia de vehículos
 - [ ] Datos del coche conectado y el Reglamento de Datos europeo
+- [x] Vender tu coche en el Club Grupo Goyeneche: qué necesitamos
