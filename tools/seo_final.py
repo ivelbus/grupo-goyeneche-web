@@ -5,7 +5,7 @@
 - Al compartir una ficha (WhatsApp, redes) se ve la foto del coche, no el logo.
 - Las fichas sin descripción llevan un texto propio, hecho solo con los datos del panel.
 - Cada ficha enlaza a otros coches en venta.
-- El listado y las fichas destacan el informe pericial de un perito colegiado (pedido por Ignacio, dic. 2026).
+- El listado y las fichas destacan el informe pericial de un perito colegiado y la garantía propia de 1 año (pedido por Ignacio, dic. 2026).
 """
 import html
 import os
@@ -24,10 +24,16 @@ PORTADA = {
 
 
 PERITO = {
-    "es": ("Todos nuestros coches vienen revisados con informe pericial de un perito colegiado independiente.",
-           "Revisado con informe pericial de un perito colegiado independiente, como todos nuestros coches."),
-    "en": ("All our cars come inspected, with an expert report from an independent chartered assessor (perito colegiado).",
-           "Inspected with an expert report from an independent chartered assessor (perito colegiado), like all our cars."),
+    "es": ("Todos nuestros coches vienen revisados por un perito colegiado independiente, con su informe técnico de estado "
+           "y funcionamiento, y con 1 año de garantía propia de Grupo Goyeneche.",
+           ["Informe pericial de un perito colegiado independiente: frenos, dirección, transmisión, suspensión, motor, "
+            "carrocería, interior, bajos, luces y neumáticos, y comprobación de los kilómetros.",
+            "1 año de garantía propia de Grupo Goyeneche."]),
+    "en": ("All our cars are inspected by an independent chartered assessor (perito colegiado), with a technical report on "
+           "their condition, and come with Grupo Goyeneche's own 1-year warranty.",
+           ["Expert report from an independent chartered assessor (perito colegiado): brakes, steering, transmission, "
+            "suspension, engine, bodywork, interior, underbody, lights and tyres, plus a mileage check.",
+            "Grupo Goyeneche's own 1-year warranty."]),
 }
 
 
@@ -84,7 +90,7 @@ def main():
 
             def fn(t):
                 t = poner_titulo(t, titulo + " | Goyeneche")
-                perito = f'<p class="car-perito"><strong>✓ {html.escape(PERITO[lang][1])}</strong></p>'
+                perito = "".join(f'<p class="car-perito"><strong>✓ {html.escape(x)}</strong></p>' for x in PERITO[lang][1])
                 if perito not in t:
                     t = t.replace('</strong></p>\n<ul class="stock-specs">', '</strong></p>\n' + perito + '\n<ul class="stock-specs">', 1)
                 if c["fotos"]:
