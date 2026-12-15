@@ -5,6 +5,7 @@
 - Al compartir una ficha (WhatsApp, redes) se ve la foto del coche, no el logo.
 - Las fichas sin descripción llevan un texto propio, hecho solo con los datos del panel.
 - Cada ficha enlaza a otros coches en venta.
+- El listado y las fichas destacan el informe pericial de un perito colegiado (pedido por Ignacio, dic. 2026).
 """
 import html
 import os
@@ -19,6 +20,14 @@ from build import BASE, CARS, FUEL, GEAR, load_cars, num  # noqa: E402
 PORTADA = {
     "index.html": "Coches de segunda mano en la Comunidad de Madrid | Grupo Goyeneche",
     "en/index.html": "Used cars in the Community of Madrid | Grupo Goyeneche",
+}
+
+
+PERITO = {
+    "es": ("Todos nuestros coches vienen revisados con informe pericial de un perito colegiado independiente.",
+           "Revisado con informe pericial de un perito colegiado independiente, como todos nuestros coches."),
+    "en": ("All our cars come inspected, with an expert report from an independent chartered assessor (perito colegiado).",
+           "Inspected with an expert report from an independent chartered assessor (perito colegiado), like all our cars."),
 }
 
 
@@ -63,6 +72,9 @@ def main():
         editar(os.path.join(DIST, rel), lambda t, x=titulo: poner_titulo(t, x))
     coches = load_cars()
     for lang in ("es", "en"):
+        aviso = f'<p class="lead"><strong>{html.escape(PERITO[lang][0])}</strong></p>'
+        editar(os.path.join(DIST, CARS[lang].strip("/"), "index.html"),
+               lambda t, a=aviso: t if a in t else t.replace('</p><div class="stock-grid">', '</p>' + a + '<div class="stock-grid">', 1))
         for i, c in enumerate(coches):
             ruta = os.path.join(DIST, CARS[lang].strip("/"), c["slug"], "index.html")
             nombre = f"{c['title']} {c.get('version') or ''}".strip()
@@ -72,6 +84,9 @@ def main():
 
             def fn(t):
                 t = poner_titulo(t, titulo + " | Goyeneche")
+                perito = f'<p class="car-perito"><strong>✓ {html.escape(PERITO[lang][1])}</strong></p>'
+                if perito not in t:
+                    t = t.replace('</strong></p>\n<ul class="stock-specs">', '</strong></p>\n' + perito + '\n<ul class="stock-specs">', 1)
                 if c["fotos"]:
                     u = c["fotos"][0]
                     u = u if u.startswith("http") else BASE + u
