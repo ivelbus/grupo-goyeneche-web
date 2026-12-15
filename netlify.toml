@@ -19,6 +19,31 @@
   status = 301
   force = true
 
+# Dominio antiguo de la gestoría: todo va a la portada de la web principal
+[[redirects]]
+  from = "https://serviciosgoyeneche.com/*"
+  to = "https://grupogoyenechegallery.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.serviciosgoyeneche.com/*"
+  to = "https://grupogoyenechegallery.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://serviciosgoyeneche.com/*"
+  to = "https://grupogoyenechegallery.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.serviciosgoyeneche.com/*"
+  to = "https://grupogoyenechegallery.com/"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/favicon.ico"
   to = "/img/favicon.png"
