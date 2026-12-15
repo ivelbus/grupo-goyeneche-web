@@ -737,12 +737,16 @@ def main():
             paths[p["slug"]] = p["path"]
     for lang in ("es", "en"):
         build_blog(lang, posts[lang], paths)
-    now = datetime.now(timezone.utc).date().isoformat()
-    loc = [BASE + m["slug"] for m in urls] + [BASE + BLOG["es"], BASE + BLOG["en"]]
-    loc += [BASE + p["path"] for pl in posts.values() for p in pl]
-    loc += [BASE + u for u in build_cars()]
+    # lastmod solo cuando la fecha es real (entradas y portadas del blog); poner la fecha
+    # de compilación en todas las URLs hace que Google deje de fiarse de esta señal
+    loc = [(BASE + m["slug"], "") for m in urls]
+    for lang in ("es", "en"):
+        loc.append((BASE + BLOG[lang], posts[lang][0]["date"] if posts[lang] else ""))
+    loc += [(BASE + p["path"], p["date"]) for pl in posts.values() for p in pl]
+    loc += [(BASE + u, "") for u in build_cars()]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-    sitemap += "".join(f"<url><loc>{u}</loc><lastmod>{now}</lastmod></url>" for u in loc) + "</urlset>"
+    sitemap += "".join(f"<url><loc>{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>"
+                       for u, d in loc) + "</urlset>"
     write("/sitemap.xml", sitemap)
     write("/robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: {BASE}/sitemap.xml\n")
     print(f"OK: {len(urls)} páginas, {len(posts['es'])} entradas ES, {len(posts['en'])} entradas EN -> dist/")
