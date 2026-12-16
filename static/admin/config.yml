@@ -62,6 +62,7 @@ collections:
       - {label: Descripción, name: descripcion, widget: markdown, required: false, buttons: [bold, italic, bulleted-list, numbered-list, heading-three], editor_components: [], hint: "Equipamiento, mantenimiento, estado, por qué merece la pena…"}
       - {label: "Descripción en inglés (opcional)", name: descripcion_en, widget: markdown, required: false, buttons: [bold, italic, bulleted-list], editor_components: []}
       - {label: "Enlace al anuncio en coches.net (opcional)", name: enlace_cochesnet, widget: string, required: false}
+      - {label: "Enlace al anuncio en Wallapop (opcional)", name: enlace_wallapop, widget: string, required: false}
       - {label: Fecha de alta, name: fecha, widget: datetime, format: "YYYY-MM-DDTHH:mm:ss", date_format: "DD/MM/YYYY", time_format: "HH:mm"}
 
   - name: ajustes
