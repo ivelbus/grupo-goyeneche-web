@@ -9,7 +9,7 @@
   "combustible": "diesel",
   "cambio": "",
   "potencia_cv": 115,
-  "precio": 6900,
+  "precio": 5800,
   "carroceria": "compacto",
   "etiqueta_dgt": "",
   "color": "",
@@ -22,5 +22,6 @@
   "descripcion": "",
   "descripcion_en": "",
   "enlace_cochesnet": "https://www.coches.net/bmw-serie-1-116d-3p-diesel-2009-en-madrid-72060457-covo.aspx",
-  "fecha": "2026-12-07T10:43:00"
+  "fecha": "2026-12-07T10:43:00",
+  "precio_anterior": 6900
 }

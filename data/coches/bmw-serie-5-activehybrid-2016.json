@@ -9,7 +9,7 @@
   "combustible": "hibrido",
   "cambio": "",
   "potencia_cv": 340,
-  "precio": 24000,
+  "precio": 16000,
   "carroceria": "berlina",
   "etiqueta_dgt": "",
   "color": "",
@@ -22,5 +22,6 @@
   "descripcion": "",
   "descripcion_en": "",
   "enlace_cochesnet": "https://www.coches.net/bmw-serie-5-activehybrid-5-4p-electrico-hibrido-2017-en-madrid-72033472-covo.aspx",
-  "fecha": "2026-12-07T10:48:00"
+  "fecha": "2026-12-07T10:48:00",
+  "precio_anterior": 24000
 }

@@ -9,7 +9,7 @@
   "combustible": "gasolina",
   "cambio": "",
   "potencia_cv": 300,
-  "precio": 24000,
+  "precio": 19500,
   "carroceria": "compacto",
   "etiqueta_dgt": "",
   "color": "",
@@ -22,5 +22,6 @@
   "descripcion": "",
   "descripcion_en": "",
   "enlace_cochesnet": "https://www.coches.net/volkswagen-golf-r-20-tsi-300cv-bmt-4motion-5p-gasolina-2014-en-madrid-72083215-covo.aspx",
-  "fecha": "2026-12-07T10:49:00"
+  "fecha": "2026-12-07T10:49:00",
+  "precio_anterior": 24000
 }
