@@ -9,7 +9,7 @@
   "combustible": "gasolina",
   "cambio": "",
   "potencia_cv": 265,
-  "precio": 9990,
+  "precio": 7500,
   "carroceria": "compacto",
   "etiqueta_dgt": "",
   "color": "",
@@ -22,5 +22,6 @@
   "descripcion": "",
   "descripcion_en": "",
   "enlace_cochesnet": "https://www.coches.net/bmw-serie-1-130i-5p-gasolina-2006-en-madrid-71623884-covo.aspx",
-  "fecha": "2026-12-07T10:44:00"
+  "fecha": "2026-12-07T10:44:00",
+  "precio_anterior": 9990
 }
