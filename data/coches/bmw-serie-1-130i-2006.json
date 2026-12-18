@@ -9,19 +9,61 @@
   "combustible": "gasolina",
   "cambio": "",
   "potencia_cv": 265,
-  "precio": 7500,
+  "precio": 9900,
   "carroceria": "compacto",
   "etiqueta_dgt": "",
   "color": "",
   "garantia": "",
   "fotos": [
     {
-      "foto": "https://pro.fastly.ccdn.es/pro/pro/vehicles/images/7d/7d17d9ac-e714-4e19-8dc6-1a629f5d6ce1/640x480cut/"
+      "foto": "https://cdn.wallapop.com/images/10420/lm/7o/__/c10420p1307099898/i6890937725.jpg?pictureSize=W800"
+    },
+    {
+      "foto": "https://cdn.wallapop.com/images/10420/lm/7o/__/c10420p1307099898/i6890937741.jpg?pictureSize=W800"
+    },
+    {
+      "foto": "https://cdn.wallapop.com/images/10420/lm/7o/__/c10420p1307099898/i6890937755.jpg?pictureSize=W800"
+    },
+    {
+      "foto": "https://cdn.wallapop.com/images/10420/lm/7o/__/c10420p1307099898/i6890937765.jpg?pictureSize=W800"
+    },
+    {
+      "foto": "https://cdn.wallapop.com/images/10420/lm/7o/__/c10420p1307099898/i6890937770.jpg?pictureSize=W800"
+    },
+    {
+      "foto": "https://cdn.wallapop.com/images/10420/lm/7o/__/c10420p1307099898/i6890937780.jpg?pictureSize=W800"
+    },
+    {
+      "foto": "https://cdn.wallapop.com/images/10420/lm/7o/__/c10420p1307099898/i6890937787.jpg?pictureSize=W800"
+    },
+    {
+      "foto": "https://cdn.wallapop.com/images/10420/lm/7o/__/c10420p1307099898/i6890937793.jpg?pictureSize=W800"
+    },
+    {
+      "foto": "https://cdn.wallapop.com/images/10420/lm/7o/__/c10420p1307099898/i6890937798.jpg?pictureSize=W800"
+    },
+    {
+      "foto": "https://cdn.wallapop.com/images/10420/lm/7o/__/c10420p1307099898/i6890937805.jpg?pictureSize=W800"
+    },
+    {
+      "foto": "https://cdn.wallapop.com/images/10420/lm/7o/__/c10420p1307099898/i6890937821.jpg?pictureSize=W800"
+    },
+    {
+      "foto": "https://cdn.wallapop.com/images/10420/lm/7o/__/c10420p1307099898/i6890937844.jpg?pictureSize=W800"
+    },
+    {
+      "foto": "https://cdn.wallapop.com/images/10420/lm/7o/__/c10420p1307099898/i6890937861.jpg?pictureSize=W800"
+    },
+    {
+      "foto": "https://cdn.wallapop.com/images/10420/lm/7o/__/c10420p1307099898/i6890937888.jpg?pictureSize=W800"
+    },
+    {
+      "foto": "https://cdn.wallapop.com/images/10420/lm/7o/__/c10420p1307099898/i6890937903.jpg?pictureSize=W800"
     }
   ],
   "descripcion": "",
   "descripcion_en": "",
   "enlace_cochesnet": "https://www.coches.net/bmw-serie-1-130i-5p-gasolina-2006-en-madrid-71623884-covo.aspx",
   "fecha": "2026-12-07T10:44:00",
-  "precio_anterior": 9990
+  "enlace_wallapop": "https://es.wallapop.com/item/bmw-serie-1-2006-1307099898"
 }
