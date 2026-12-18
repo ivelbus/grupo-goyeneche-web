@@ -51,7 +51,7 @@ Marcar con [x] al publicar.
 - [x] Qué es la ITV y qué mirar en el historial de inspecciones
 - [x] Etiquetas ambientales de la DGT y zonas de bajas emisiones en Madrid
 - [x] Contrato de compraventa de un coche usado: qué debe incluir
-- [ ] Cambio de titularidad: pasos, impuestos y plazos
+- [x] Cambio de titularidad: pasos, impuestos y plazos
 - [x] Correa o cadena de distribución: cuándo cambiarla
 - [ ] Embrague: señales de desgaste y coste de cambiarlo
 - [ ] Coche de renting de segunda mano: ventajas y qué revisar
