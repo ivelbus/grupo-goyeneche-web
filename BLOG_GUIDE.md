@@ -53,7 +53,7 @@ Marcar con [x] al publicar.
 - [x] Contrato de compraventa de un coche usado: qué debe incluir
 - [x] Cambio de titularidad: pasos, impuestos y plazos
 - [x] Correa o cadena de distribución: cuándo cambiarla
-- [ ] Embrague: señales de desgaste y coste de cambiarlo
+- [x] Embrague: señales de desgaste y coste de cambiarlo
 - [ ] Coche de renting de segunda mano: ventajas y qué revisar
 - [ ] Diésel o gasolina de ocasión en la actualidad
 - [ ] Neumáticos: cómo leer la fecha y el desgaste
