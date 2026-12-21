@@ -54,7 +54,7 @@ Marcar con [x] al publicar.
 - [x] Cambio de titularidad: pasos, impuestos y plazos
 - [x] Correa o cadena de distribución: cuándo cambiarla
 - [x] Embrague: señales de desgaste y coste de cambiarlo
-- [ ] Coche de renting de segunda mano: ventajas y qué revisar
+- [x] Coche de renting de segunda mano: ventajas y qué revisar
 - [ ] Diésel o gasolina de ocasión en la actualidad
 - [ ] Neumáticos: cómo leer la fecha y el desgaste
 - [ ] Cómo detectar un coche que ha sufrido una inundación
