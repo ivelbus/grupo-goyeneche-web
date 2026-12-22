@@ -6,6 +6,7 @@
 - Las fichas sin descripción llevan un texto propio, hecho solo con los datos del panel.
 - Cada ficha enlaza a otros coches en venta.
 - El listado y las fichas destacan el informe pericial de un perito colegiado y la garantía propia de 1 año (pedido por Ignacio, dic. 2026).
+- La descripción que ve Google (y la de compartir) también lo dice, con «Comunidad de Madrid» en vez de «(Madrid)».
 """
 import html
 import os
@@ -52,6 +53,25 @@ def poner_titulo(t, titulo):
     return re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + e, t, count=1)
 
 
+def poner_desc(t, desc):
+    e = html.escape(desc)
+    t = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + e, t, count=1)
+    return re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + e, t, count=1)
+
+
+def desc_coche(c, lang):
+    nombre = c["title"]  # sin versión: así cabe lo importante en lo que muestra Google
+    fuel = FUEL[lang].get(c.get("combustible", ""), "").lower()
+    km, precio = num(c.get("km")), num(c.get("precio"))
+    if lang == "es":
+        datos = ", ".join(x for x in [f"{km} km" if km else "", fuel, f"{precio} €"] if x)
+        return (f"{nombre} de {c.get('anio')}, {datos}. Revisado por perito colegiado independiente, con informe técnico "
+                f"y 1 año de garantía. Torres de la Alameda, Comunidad de Madrid.")
+    datos = ", ".join(x for x in [f"{km} km" if km else "", fuel, f"€{precio}"] if x)
+    return (f"{c.get('anio')} {nombre}: {datos}. Inspected by an independent chartered assessor, with a technical report "
+            f"and a 1-year warranty. Torres de la Alameda, Community of Madrid.")
+
+
 def texto_coche(c, lang):
     nombre = f"{c['title']} {c.get('version') or ''}".strip()
     km, cv, precio = num(c.get("km")), c.get("potencia_cv"), num(c.get("precio"))
@@ -79,17 +99,26 @@ def main():
     coches = load_cars()
     for lang in ("es", "en"):
         aviso = f'<p class="lead"><strong>{html.escape(PERITO[lang][0])}</strong></p>'
+        ldesc = (f"{len(coches)} coches de segunda mano revisados por perito colegiado independiente, con informe técnico y 1 año "
+                 "de garantía. Torres de la Alameda, Comunidad de Madrid." if lang == "es" else
+                 f"{len(coches)} used cars inspected by an independent chartered assessor, with a technical report and a 1-year "
+                 "warranty. Torres de la Alameda, Community of Madrid.")
         editar(os.path.join(DIST, CARS[lang].strip("/"), "index.html"),
-               lambda t, a=aviso: t if a in t else t.replace('</p><div class="stock-grid">', '</p>' + a + '<div class="stock-grid">', 1))
+               lambda t, a=aviso, d=ldesc: poner_desc(t if a in t else t.replace('</p><div class="stock-grid">', '</p>' + a + '<div class="stock-grid">', 1), d))
         for i, c in enumerate(coches):
             ruta = os.path.join(DIST, CARS[lang].strip("/"), c["slug"], "index.html")
             nombre = f"{c['title']} {c.get('version') or ''}".strip()
-            titulo = (f"{nombre} {c.get('anio')} de segunda mano · {num(c.get('precio'))} €" if lang == "es"
-                      else f"Used {nombre} {c.get('anio')} · €{num(c.get('precio'))}")
+            def tit(n):
+                return (f"{n} {c.get('anio')} de segunda mano · {num(c.get('precio'))} €" if lang == "es"
+                        else f"Used {n} {c.get('anio')} · €{num(c.get('precio'))}")
+            titulo = tit(nombre)
+            if len(titulo) > 53:  # con « | Goyeneche» pasaría de ~65: Google cortaría el precio
+                titulo = tit(c["title"])
             otros = (coches[i + 1:] + coches[:i])[:3]
 
             def fn(t):
                 t = poner_titulo(t, titulo + " | Goyeneche")
+                t = poner_desc(t, desc_coche(c, lang))
                 perito = "".join(f'<p class="car-perito"><strong>✓ {html.escape(x)}</strong></p>' for x in PERITO[lang][1])
                 if perito not in t:
                     t = t.replace('</strong></p>\n<ul class="stock-specs">', '</strong></p>\n' + perito + '\n<ul class="stock-specs">', 1)
