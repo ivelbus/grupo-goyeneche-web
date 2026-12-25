@@ -56,7 +56,7 @@ Marcar con [x] al publicar.
 - [x] Embrague: señales de desgaste y coste de cambiarlo
 - [x] Coche de renting de segunda mano: ventajas y qué revisar
 - [x] Diésel o gasolina de ocasión en la actualidad
-- [ ] Neumáticos: cómo leer la fecha y el desgaste
+- [x] Neumáticos: cómo leer la fecha y el desgaste
 - [ ] Cómo detectar un coche que ha sufrido una inundación
 - [ ] Coche de flota o rent a car de ocasión: qué saber
 - [ ] Testigos del cuadro de mandos: cuáles exigen parar
