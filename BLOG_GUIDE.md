@@ -57,7 +57,7 @@ Marcar con [x] al publicar.
 - [x] Coche de renting de segunda mano: ventajas y qué revisar
 - [x] Diésel o gasolina de ocasión en la actualidad
 - [x] Neumáticos: cómo leer la fecha y el desgaste
-- [ ] Cómo detectar un coche que ha sufrido una inundación
+- [x] Cómo detectar un coche que ha sufrido una inundación
 - [ ] Coche de flota o rent a car de ocasión: qué saber
 - [ ] Testigos del cuadro de mandos: cuáles exigen parar
 - [ ] Batería de 12 V: síntomas de fallo y cuidados en invierno
