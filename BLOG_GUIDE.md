@@ -59,7 +59,7 @@ Marcar con [x] al publicar.
 - [x] Neumáticos: cómo leer la fecha y el desgaste
 - [x] Cómo detectar un coche que ha sufrido una inundación
 - [ ] Coche de flota o rent a car de ocasión: qué saber
-- [ ] Testigos del cuadro de mandos: cuáles exigen parar
+- [x] Testigos del cuadro de mandos: cuáles exigen parar
 - [ ] Batería de 12 V: síntomas de fallo y cuidados en invierno
 - [ ] Cómo vender tu coche usado al mejor precio y con seguridad
 - [ ] Cajas de cambio automáticas: mantenimiento que suele olvidarse
