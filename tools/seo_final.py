@@ -23,6 +23,13 @@ PORTADA = {
     "en/index.html": "Used cars in the Community of Madrid | Grupo Goyeneche",
 }
 
+PORTADA_DESC = {
+    "index.html": ("Coches de segunda mano en Torres de la Alameda, Comunidad de Madrid, revisados por perito colegiado "
+                   "independiente, con informe técnico y 1 año de garantía."),
+    "en/index.html": ("Used cars in Torres de la Alameda, Community of Madrid, inspected by an independent chartered "
+                      "assessor, with a technical report and a 1-year warranty."),
+}
+
 
 PERITO = {
     "es": ("Todos nuestros coches vienen revisados por un perito colegiado independiente, con su informe técnico de estado "
@@ -95,7 +102,7 @@ def texto_coche(c, lang):
 
 def main():
     for rel, titulo in PORTADA.items():
-        editar(os.path.join(DIST, rel), lambda t, x=titulo: poner_titulo(t, x))
+        editar(os.path.join(DIST, rel), lambda t, x=titulo, d=PORTADA_DESC[rel]: poner_desc(poner_titulo(t, x), d))
     coches = load_cars()
     for lang in ("es", "en"):
         aviso = f'<p class="lead"><strong>{html.escape(PERITO[lang][0])}</strong></p>'
