@@ -58,7 +58,7 @@ Marcar con [x] al publicar.
 - [x] Diésel o gasolina de ocasión en la actualidad
 - [x] Neumáticos: cómo leer la fecha y el desgaste
 - [x] Cómo detectar un coche que ha sufrido una inundación
-- [ ] Coche de flota o rent a car de ocasión: qué saber
+- [x] Coche de flota o rent a car de ocasión: qué saber
 - [x] Testigos del cuadro de mandos: cuáles exigen parar
 - [x] Batería de 12 V: síntomas de fallo y cuidados en invierno
 - [ ] Cómo vender tu coche usado al mejor precio y con seguridad
